@@ -1,0 +1,391 @@
+/* =========================
+        GLOBAL STYLE
+========================= */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  color:#181818;
+}
+
+.font-open-sans{
+  font-family:"Open Sans",sans-serif;
+}
+
+img{
+  width:100%;
+  display:block;
+}
+
+section{
+  padding-top:130px;
+}
+
+/* =========================
+          BUTTON
+========================= */
+
+.btn{
+  font-size:20px;
+  font-weight:600;
+  background-color:#FD6E0A;
+  color:white;
+  padding:18px 35px;
+  border:none;
+  border-radius:5px;
+  cursor:pointer;
+}
+
+.btn-outline{
+  background:transparent;
+  border:2px solid #FD6E0A;
+  color:#FD6E0A;
+}
+
+/* =========================
+          HEADER
+========================= */
+
+header{
+  background:
+  url(../css/img/developer.png),
+  url(../css/img/header_bg.png),
+  #FFF8F3;
+
+  background-repeat:no-repeat;
+  background-position:top left,bottom right;
+
+  padding-top:50px;
+}
+
+/* =========================
+            NAV
+========================= */
+
+nav{
+  width:71%;
+  max-width:1140px;
+
+  margin:0 auto;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo h3{
+  font-size:45px;
+  font-weight:800;
+}
+
+.orange{
+  color:#FD6E0A;
+}
+
+/* =========================
+        NAVIGATION
+========================= */
+
+.list{
+  display:flex;
+  align-items:center;
+  gap:50px;
+
+  list-style:none;
+}
+
+.list a{
+  text-decoration:none;
+  color:#474747;
+  font-size:20px;
+}
+
+/* =========================
+          BANNER
+========================= */
+
+.banner{
+  margin:45px 100px 0 230px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.content{
+  max-width:585px;
+}
+
+.content h2{
+  font-size:45px;
+  font-weight:600;
+  color:#474747;
+
+  margin-bottom:5px;
+}
+
+.content h1{
+  font-size:85px;
+  font-weight:700;
+
+  margin-bottom:20px;
+}
+
+.content p{
+  font-size:18px;
+  line-height:30px;
+  color:#757575;
+
+  margin-bottom:30px;
+}
+
+.banner-btn{
+  display:flex;
+  gap:20px;
+}
+
+.image{
+  max-width:580px;
+}
+
+/* =========================
+          ABOUT
+========================= */
+
+.about-container{
+  width:71%;
+  max-width:1140px;
+
+  margin:0 auto;
+
+  background:#FFF8F3;
+
+  padding:130px 150px;
+
+  text-align:center;
+}
+
+.aboutme{
+  max-width:827px;
+  margin:0 auto;
+}
+
+.aboutme h2{
+  font-size:35px;
+  margin-bottom:30px;
+}
+
+.aboutme p{
+  font-size:18px;
+  line-height:30px;
+  color:#757575;
+
+  margin-bottom:30px;
+}
+
+.info-card{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.info-card p{
+  color:#757575;
+  margin-bottom:5px;
+}
+
+.info-card h4{
+  font-size:20px;
+  font-weight:700;
+}
+
+/* =========================
+          SKILL
+========================= */
+
+.skillabout{
+  width:71%;
+  max-width:1140px;
+
+  margin:0 auto;
+}
+
+.skillbox{
+  display:flex;
+  gap:24px;
+}
+
+.skillcard{
+  padding:30px;
+
+  box-shadow:0 6px 50px rgba(0,0,0,0.06);
+  border-radius:5px;
+}
+
+.skillcard img{
+  width:44px;
+  margin-bottom:30px;
+}
+
+.skillcard h3{
+  font-size:20px;
+  margin-bottom:20px;
+}
+
+.skillcard p{
+  color:#757575;
+  line-height:28px;
+}
+
+/* =========================
+       RESUME SECTION
+========================= */
+
+.resume-section{
+  padding-bottom:130px;
+}
+
+.section-title{
+  text-align:center;
+
+  font-size:35px;
+  margin-bottom:100px;
+}
+
+.resume-container{
+  width:71%;
+  max-width:1140px;
+
+  margin:0 auto;
+
+  display:flex;
+  gap:70px;
+}
+
+.resume-column{
+  width:50%;
+}
+
+.resume-column h2{
+  font-size:30px;
+  color:#474747;
+
+  margin-bottom:30px;
+}
+
+.resume-item{
+  padding-bottom:30px;
+  margin-bottom:30px;
+
+  border-bottom:1px solid #d1d1d1;
+}
+
+.resume-item h3{
+  font-size:25px;
+  color:#474747;
+
+  margin-bottom:10px;
+}
+
+.resume-item h4{
+  font-size:20px;
+  color:#757575;
+  font-weight:600;
+
+  margin-bottom:20px;
+}
+
+.resume-item p{
+  font-size:16px;
+  line-height:28px;
+  color:#757575;
+}
+
+/* =========================
+      DOWNLOAD BUTTON
+========================= */
+
+.button{
+  text-align:center;
+  margin-top:50px;
+}
+
+/* =========================
+          FOOTER
+========================= */
+
+.footer-section{
+  background:#FFF8F3;
+  padding:130px 0;
+}
+
+.footer-container{
+  width:71%;
+  max-width:1140px;
+
+  margin:0 auto;
+
+  display:flex;
+  justify-content:space-between;
+  gap:100px;
+}
+
+.footer-left,
+.footer-right{
+  width:50%;
+}
+
+.footer-left h2,
+.footer-right h2{
+  font-size:35px;
+
+  margin-bottom:20px;
+}
+
+.footer-left p{
+  color:#474747;
+  line-height:28px;
+
+  margin-bottom:30px;
+}
+
+.social-icons{
+  display:flex;
+  gap:24px;
+}
+
+.social-icons img{
+  width:24px;
+}
+
+.footer-right form{
+  display:flex;
+  flex-direction:column;
+  gap:24px;
+}
+
+.footer-right input,
+.footer-right textarea{
+  width:100%;
+
+  padding:18px 20px;
+
+  border:none;
+  border-radius:5px;
+  outline:none;
+
+  font-size:16px;
+}
+
+.footer-right textarea{
+  height:180px;
+  resize:none;
+}
+
+.footer-right .btn{
+  width:150px;
+}
